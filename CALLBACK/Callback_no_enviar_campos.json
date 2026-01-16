@@ -1,0 +1,1787 @@
+{
+	"info": {
+		"_postman_id": "09ea3bb6-6f8e-43a2-ace2-2386d7b3b921",
+		"name": "Callback Sin enviar campos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29460625",
+		"_collection_link": "https://red-satellite-829132.postman.co/workspace/CALLBACK-ULTIMO~36fe7b08-fb6d-43f5-a4a1-891d44294124/collection/29460625-09ea3bb6-6f8e-43a2-ace2-2386d7b3b921?action=share&source=collection_link&creator=29460625"
+	},
+	"item": [
+		{
+			"name": "CALLBACK  message-uid al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							"\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046",
+						"disabled": true
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK transferId al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK TX_ID al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK status al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK Sin type al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n           \r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK created al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK  Update al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK  Amount al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK symbol al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\"\r\n        \r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK Error Code al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK Error Message al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\"\r\n        \r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK Target bank al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK Sourcebank al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sourceWallet al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sourceSigner al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sourceBankBicfi al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK targetWallet al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n       \r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK targetSigner al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n     \r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK targetBankBicfi al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sourceChannel al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK transactionPurpose al no enviarlo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\"\r\n            \r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sin enviar el campo entities",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Respuesta 400 con error obligatorio body.entities\", function () {\r",
+							"    // 1️⃣ Validar status 400\r",
+							"    pm.response.to.have.status(400);\r",
+							"\r",
+							"    // 2️⃣ Parsear el response\r",
+							"    const jsonData = pm.response.json();\r",
+							"\r",
+							"    // 3️⃣ Validar estructura básica\r",
+							"    pm.expect(jsonData).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors.errors).to.be.an(\"array\");\r",
+							"\r",
+							"    // 4️⃣ Buscar el error específico\r",
+							"    const existeError = jsonData.errors.errors.some(err =>\r",
+							"        err.detail === \"El campo body.entities es obligatorio\"\r",
+							"    );\r",
+							"\r",
+							"    // 5️⃣ Validar que exista\r",
+							"    pm.expect(existeError).to.be.true;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\"\r\n            \r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\",\r\n    \r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK  enviar el campo entities vacio",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Respuesta 400 con error obligatorio body.entities.labels\", function () {\r",
+							"    // 1️⃣ Status 400\r",
+							"    pm.response.to.have.status(400);\r",
+							"\r",
+							"    // 2️⃣ Parsear response\r",
+							"    const jsonData = pm.response.json();\r",
+							"\r",
+							"    // 3️⃣ Validar estructura\r",
+							"    pm.expect(jsonData).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors.errors).to.be.an(\"array\");\r",
+							"\r",
+							"    // 4️⃣ Buscar error exacto\r",
+							"    const existeError = jsonData.errors.errors.some(err =>\r",
+							"        err.detail === \"El campo body.entities.labels es obligatorio\"\r",
+							"    );\r",
+							"\r",
+							"    // 5️⃣ Validar existencia\r",
+							"    pm.expect(existeError).to.be.true;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {},\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK  enviar el campo entities nulo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Respuesta 400 con error obligatorio body.entities.labels\", function () {\r",
+							"    // 1️⃣ Status 400\r",
+							"    pm.response.to.have.status(400);\r",
+							"\r",
+							"    // 2️⃣ Parsear response\r",
+							"    const jsonData = pm.response.json();\r",
+							"\r",
+							"    // 3️⃣ Validar estructura\r",
+							"    pm.expect(jsonData).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors.errors).to.be.an(\"array\");\r",
+							"\r",
+							"    // 4️⃣ Buscar error exacto\r",
+							"    const existeError = jsonData.errors.errors.some(err =>\r",
+							"        err.detail === \"El campo body.entities.labels es obligatorio\"\r",
+							"    );\r",
+							"\r",
+							"    // 5️⃣ Validar existencia\r",
+							"    pm.expect(existeError).to.be.true;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": null,\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK sin enviar el campo labels",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Respuesta 400 con error obligatorio body.entities.labels\", function () {\r",
+							"    // 1️⃣ Status 400\r",
+							"    pm.response.to.have.status(400);\r",
+							"\r",
+							"    // 2️⃣ Parsear response\r",
+							"    const jsonData = pm.response.json();\r",
+							"\r",
+							"    // 3️⃣ Validar estructura\r",
+							"    pm.expect(jsonData).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors.errors).to.be.an(\"array\");\r",
+							"\r",
+							"    // 4️⃣ Buscar error exacto\r",
+							"    const existeError = jsonData.errors.errors.some(err =>\r",
+							"        err.detail === \"El campo body.entities.labels es obligatorio\"\r",
+							"    );\r",
+							"\r",
+							"    // 5️⃣ Validar existencia\r",
+							"    pm.expect(existeError).to.be.true;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n         \r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\",\r\n            \r\n        \r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK enviar el campo labels vacio",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 400\", function () {\r",
+							"    pm.response.to.have.status(400);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {},\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CALLBACK enviar el campo labels null",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Respuesta 400 con error obligatorio body.entities.labels\", function () {\r",
+							"    // 1️⃣ Status 400\r",
+							"    pm.response.to.have.status(400);\r",
+							"\r",
+							"    // 2️⃣ Parsear response\r",
+							"    const jsonData = pm.response.json();\r",
+							"\r",
+							"    // 3️⃣ Validar estructura\r",
+							"    pm.expect(jsonData).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors).to.have.property(\"errors\");\r",
+							"    pm.expect(jsonData.errors.errors).to.be.an(\"array\");\r",
+							"\r",
+							"    // 4️⃣ Buscar error exacto\r",
+							"    const existeError = jsonData.errors.errors.some(err =>\r",
+							"        err.detail === \"El campo body.entities.labels es obligatorio\"\r",
+							"    );\r",
+							"\r",
+							"    // 5️⃣ Validar existencia\r",
+							"    pm.expect(existeError).to.be.true;\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token_callback}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "757ff2d4-d02e-4395-9941-a962ab162e27"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": null,\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

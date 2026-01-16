@@ -1,0 +1,54 @@
+{
+  "_": {
+    "postman_variable_scope": "globals",
+    "postman_exported_at": "2025-02-19T16:05:47.193Z",
+    "postman_exported_using": "Postman/11.32.3"
+  },
+  "id": "a812427a-b9f6-4c03-82a5-18e86f60ed75",
+  "name": "Globals",
+  "values": [
+    {
+      "type": "any",
+      "value": "https://business.transfiya.com.co/ach/pib/ext/transfiya/v1",
+      "key": "base-url"
+    },
+    {
+      "type": "any",
+      "value": "9d8132da5c61f7214e2c7efce6c6d455",
+      "key": "client_id"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "comentario"
+    },
+    {
+      "type": "any",
+      "value": "ee35121ee6bff61010101a072bb730b9",
+      "key": "client_secret"
+    },
+    {
+      "type": "any",
+      "value": "",
+      "key": "access_token"
+    },
+    {
+      "type": "any",
+      "value": "227aa339da1424116c8583e24da2582d",
+      "key": "client_id_callback"
+    },
+    {
+      "type": "any",
+      "value": "03098a8edac2e247e968ff3901cf2814",
+      "key": "client_secret_callback"
+    },
+    {
+      "type": "any",
+      "value": "AAIgMjI3YWEzMzlkYTE0MjQxMTZjODU4M2UyNGRhMjU4MmRSMtigCTYThXczBhe8adItiqLDVzsAOA-RpizW4dg_XZNNtpbraiySEdkSet8XhdAZNEP9shlB2EtCxzURfNSZOIJJsAVj4BpI-7uCLo2Y4vQ4z9v-7vpz9aUhwpgXESQ",
+      "key": "access_token_callback"
+    }
+  ],
+  "_postman_variable_scope": "globals",
+  "_postman_exported_at": "2026-01-16T20:02:20.949Z",
+  "_postman_exported_using": "Newman/6.1.3"
+}

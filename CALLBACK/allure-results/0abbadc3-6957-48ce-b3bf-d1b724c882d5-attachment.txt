@@ -1,0 +1,28 @@
+{
+    "entities": {
+        "labels": {
+            "txRef": "02wViu0kyB7L1dDyq",
+            "txId": "119d9deb-5e22-4113-b815-960f960c31bc",
+            "type": "SEND",
+            "status": "COMPLETED",
+            "created": "2025-12-29T18:50:58.576Z",
+            "updated": "2025-12-29T18:50:58.576Z",
+            "sourcechannel": "POS",
+            "transactionpurpose": "PAYMENTALIADOS"
+        },
+        
+        "sourceSigner": "wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq",
+        "sourceBank": "Banco rojo",
+        "sourceBankBicfi": "7095",
+        "targetWallet": "$573009873210",
+        "targetSigner": "wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46",
+        "targetBank": "Banco amarillo",
+        "targetBankBicfi": "3854",
+        "amount": "1.00",
+        "symbol": "$tin"
+    },
+    "error": {
+        "code": "0",
+        "message": "Success"
+    }
+}

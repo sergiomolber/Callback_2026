@@ -1,0 +1,76 @@
+{
+	"info": {
+		"_postman_id": "3ef11a39-ce03-4c0a-a6ae-dec5932f22fa",
+		"name": "Erroes 401",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29460625",
+		"_collection_link": "https://red-satellite-829132.postman.co/workspace/CALLBACK-ULTIMO~36fe7b08-fb6d-43f5-a4a1-891d44294124/collection/29460625-3ef11a39-ce03-4c0a-a6ae-dec5932f22fa?action=share&source=collection_link&creator=29460625"
+	},
+	"item": [
+		{
+			"name": "CALLBACK QA 401",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 401\", function () {\r",
+							"    pm.response.to.have.status(401);\r",
+							"});\r",
+							"// Imprimir el comentario en la consola de Newman\r",
+							"console.log(\"Comentario del caso de prueba: \", pm.iterationData.get(\"comentario\"));\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token213}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "message-uid",
+						"value": "54605465046"
+					},
+					{
+						"key": "api-key",
+						"value": "{{api-key}}"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"entities\": {\r\n        \"labels\": {\r\n            \"txRef\": \"02wViu0kyB7L1dDyq\",\r\n            \"txId\": \"119d9deb-5e22-4113-b815-960f960c31bc\",\r\n            \"type\": \"SEND\",\r\n            \"status\": \"COMPLETED\",\r\n            \"created\": \"2025-12-29T18:50:58.576Z\",\r\n            \"updated\": \"2025-12-29T18:50:58.576Z\",\r\n            \"sourcechannel\": \"POS\",\r\n            \"transactionpurpose\": \"PAYMENTALIADOS\"\r\n        },\r\n        \"sourceWallet\": \"$573134110107\",\r\n        \"sourceSigner\": \"wPhvAtaBdjs5BNeS7gxR6L4q9JM9rRZZTq\",\r\n        \"sourceBank\": \"Banco rojo\",\r\n        \"sourceBankBicfi\": \"7095\",\r\n        \"targetWallet\": \"$573009873210\",\r\n        \"targetSigner\": \"wa5vcMvXLxWShyWCHsknJyg5uuNP5opd46\",\r\n        \"targetBank\": \"Banco amarillo\",\r\n        \"targetBankBicfi\": \"3854\",\r\n        \"amount\": \"1.00\",\r\n        \"symbol\": \"$tin\"\r\n    },\r\n    \"error\": {\r\n        \"code\": \"0\",\r\n        \"message\": \"Success\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base-url}}/transfers/zPSaK3TzhqfPMitnm/callback",
+					"host": [
+						"{{base-url}}"
+					],
+					"path": [
+						"transfers",
+						"zPSaK3TzhqfPMitnm",
+						"callback"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
